@@ -10,4 +10,6 @@ Citations:
 
 [5] "A spreading-activation theory of semantic processing." Allan M. Collins; Elizabeth F. Loftus
 
-[6] "A spreading activation theory of memory " John R. Anderson
+[6] "A spreading activation theory of memory" John R. Anderson
+
+[7] "Boosting Item Keyword Search with Spreading Activation" Dipti Aswath, James D’cunha, Syed Toufeeq Ahmed, Hasan Davulcu
