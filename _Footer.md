@@ -13,3 +13,7 @@ Citations:
 [6] "A spreading activation theory of memory" John R. Anderson
 
 [7] "Boosting Item Keyword Search with Spreading Activation" Dipti Aswath, James D’cunha, Syed Toufeeq Ahmed, Hasan Davulcu
+
+[8] http://qwone.com/~jason/20Newsgroups/
+
+[9] http://www.ncbi.nlm.nih.gov/pmc/
