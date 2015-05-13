@@ -7,3 +7,7 @@ Citations:
 [3] "Correlated Topic Models" David M. Blei, John D. Lafferty
 
 [4] "Latent Dirichlet Allocation" David M. Blei, Andrew Y. Ng, Michael I. Jordan
+
+[5] "A spreading-activation theory of semantic processing." Allan M. Collins; Elizabeth F. Loftus
+
+[6] "A spreading activation theory of memory " John R. Anderson
