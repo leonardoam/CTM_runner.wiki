@@ -17,3 +17,11 @@ Citations:
 [8] http://qwone.com/~jason/20Newsgroups/
 
 [9] http://www.ncbi.nlm.nih.gov/pmc/
+
+[10] http://www.inside-r.org/r-doc/graphics
+
+[11] http://cran.r-project.org/web/packages/corrplot/vignettes/corrplot-intro.html
+
+[12] http://cran.r-project.org/web/packages/igraph/index.html
+
+[13] http://gephi.github.io/
