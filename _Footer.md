@@ -25,3 +25,7 @@ Citations:
 [12] http://cran.r-project.org/web/packages/igraph/index.html
 
 [13] http://gephi.github.io/
+
+[14] https://marketplace.gephi.org/plugin/force-atlas-3d/
+
+[15] https://marketplace.gephi.org/plugin/openord-layout/
